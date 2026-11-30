@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 25,
-  "version": "2026-11-23T14:39:26Z",
+  "version": "2026-11-30T15:28:22Z",
   "source": "tmdb-keywords:cult film,b movie,exploitation",
   "providerKeys": [
     "tmdb:movie:540",
@@ -922,6 +922,7 @@
     "tmdb:movie:803689",
     "tmdb:movie:805597",
     "tmdb:movie:812654",
+    "tmdb:movie:831017",
     "tmdb:movie:831529",
     "tmdb:movie:839737",
     "tmdb:movie:840705",
@@ -1066,6 +1067,7 @@
     "tmdb:movie:1663425",
     "tmdb:movie:1664251",
     "tmdb:movie:1667379",
+    "tmdb:movie:1678857",
     "tmdb:movie:1691763",
     "tmdb:movie:1692683",
     "tmdb:movie:1704454",

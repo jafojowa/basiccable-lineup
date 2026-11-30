@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 116,
-  "version": "2026-11-23T14:39:26Z",
+  "version": "2026-11-30T15:28:22Z",
   "source": "tmdb-keywords:sketch comedy",
   "providerKeys": [
     "tmdb:tv:41",
@@ -142,6 +142,7 @@
     "tmdb:tv:19217",
     "tmdb:tv:20000",
     "tmdb:tv:21634",
+    "tmdb:tv:22090",
     "tmdb:tv:22329",
     "tmdb:tv:22700",
     "tmdb:tv:22907",
@@ -415,6 +416,7 @@
     "tmdb:tv:337580",
     "tmdb:tv:337787",
     "tmdb:tv:338795",
-    "tmdb:tv:341647"
+    "tmdb:tv:341647",
+    "tmdb:tv:343332"
   ]
 }

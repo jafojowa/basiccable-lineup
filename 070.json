@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 70,
-  "version": "2026-11-23T14:39:26Z",
+  "version": "2026-11-30T15:28:22Z",
   "source": "tmdb-keywords:based on video game,video game",
   "providerKeys": [
     "tmdb:movie:97",
@@ -312,7 +312,6 @@
     "tmdb:movie:372804",
     "tmdb:movie:375861",
     "tmdb:movie:378379",
-    "tmdb:movie:381356",
     "tmdb:movie:382190",
     "tmdb:movie:382766",
     "tmdb:movie:384595",
@@ -778,7 +777,6 @@
     "tmdb:movie:1400252",
     "tmdb:movie:1401586",
     "tmdb:movie:1408208",
-    "tmdb:movie:1413389",
     "tmdb:movie:1413533",
     "tmdb:movie:1413536",
     "tmdb:movie:1414841",
@@ -915,6 +913,8 @@
     "tmdb:movie:1810772",
     "tmdb:movie:1812135",
     "tmdb:movie:1820346",
-    "tmdb:movie:1821231"
+    "tmdb:movie:1821231",
+    "tmdb:movie:1842619",
+    "tmdb:movie:1847778"
   ]
 }

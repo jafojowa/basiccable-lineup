@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 19,
-  "version": "2026-11-23T14:39:26Z",
+  "version": "2026-11-30T15:28:22Z",
   "source": "tmdb-keywords:monster,kaiju,giant monster,shark",
   "providerKeys": [
     "tmdb:movie:12",
@@ -1277,7 +1277,6 @@
     "tmdb:movie:846720",
     "tmdb:movie:847076",
     "tmdb:movie:849777",
-    "tmdb:movie:850657",
     "tmdb:movie:851013",
     "tmdb:movie:851787",
     "tmdb:movie:851794",
@@ -1701,6 +1700,7 @@
     "tmdb:movie:1442776",
     "tmdb:movie:1443933",
     "tmdb:movie:1446778",
+    "tmdb:movie:1450980",
     "tmdb:movie:1454292",
     "tmdb:movie:1454682",
     "tmdb:movie:1454898",
@@ -1725,6 +1725,7 @@
     "tmdb:movie:1499873",
     "tmdb:movie:1503685",
     "tmdb:movie:1503822",
+    "tmdb:movie:1504635",
     "tmdb:movie:1508853",
     "tmdb:movie:1509479",
     "tmdb:movie:1513307",
@@ -1820,7 +1821,6 @@
     "tmdb:movie:1721270",
     "tmdb:movie:1722803",
     "tmdb:movie:1723068",
-    "tmdb:movie:1723448",
     "tmdb:movie:1723992",
     "tmdb:movie:1724422",
     "tmdb:movie:1724581",
@@ -1870,6 +1870,8 @@
     "tmdb:movie:1816516",
     "tmdb:movie:1823757",
     "tmdb:movie:1826620",
-    "tmdb:movie:1831373"
+    "tmdb:movie:1831373",
+    "tmdb:movie:1844288",
+    "tmdb:movie:1853775"
   ]
 }

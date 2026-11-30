@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 94,
-  "version": "2026-11-23T14:39:26Z",
+  "version": "2026-11-30T15:28:22Z",
   "source": "tmdb-keywords:teenager,high school",
   "providerKeys": [
     "tmdb:tv:6",
@@ -34,6 +34,7 @@
     "tmdb:tv:1432",
     "tmdb:tv:1487",
     "tmdb:tv:1536",
+    "tmdb:tv:1550",
     "tmdb:tv:1715",
     "tmdb:tv:1760",
     "tmdb:tv:1777",
@@ -776,6 +777,7 @@
     "tmdb:tv:129516",
     "tmdb:tv:129806",
     "tmdb:tv:130822",
+    "tmdb:tv:130862",
     "tmdb:tv:131114",
     "tmdb:tv:131135",
     "tmdb:tv:131206",
@@ -801,6 +803,7 @@
     "tmdb:tv:138882",
     "tmdb:tv:139130",
     "tmdb:tv:139814",
+    "tmdb:tv:152393",
     "tmdb:tv:153999",
     "tmdb:tv:154205",
     "tmdb:tv:155176",
@@ -1003,7 +1006,6 @@
     "tmdb:tv:271199",
     "tmdb:tv:271255",
     "tmdb:tv:272556",
-    "tmdb:tv:273853",
     "tmdb:tv:274265",
     "tmdb:tv:274302",
     "tmdb:tv:274359",
@@ -1058,7 +1060,6 @@
     "tmdb:tv:297646",
     "tmdb:tv:297710",
     "tmdb:tv:298045",
-    "tmdb:tv:298060",
     "tmdb:tv:298168",
     "tmdb:tv:298505",
     "tmdb:tv:299056",
@@ -1075,6 +1076,7 @@
     "tmdb:tv:305644",
     "tmdb:tv:306231",
     "tmdb:tv:306602",
+    "tmdb:tv:306607",
     "tmdb:tv:306611",
     "tmdb:tv:306627",
     "tmdb:tv:306640",
@@ -1120,7 +1122,9 @@
     "tmdb:tv:340310",
     "tmdb:tv:340397",
     "tmdb:tv:340505",
+    "tmdb:tv:340658",
     "tmdb:tv:340903",
-    "tmdb:tv:340928"
+    "tmdb:tv:340928",
+    "tmdb:tv:343793"
   ]
 }

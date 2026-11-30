@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 32,
-  "version": "2026-11-16T12:45:39Z",
+  "version": "2026-11-30T15:28:22Z",
   "source": "tmdb-keywords:alien invasion,extraterrestrial",
   "providerKeys": [
     "tmdb:movie:74",
@@ -373,6 +373,7 @@
     "tmdb:movie:1218493",
     "tmdb:movie:1257801",
     "tmdb:movie:1275779",
+    "tmdb:movie:1286669",
     "tmdb:movie:1297540",
     "tmdb:movie:1336271",
     "tmdb:movie:1336283",
@@ -391,6 +392,7 @@
     "tmdb:movie:1496891",
     "tmdb:movie:1500442",
     "tmdb:movie:1512304",
+    "tmdb:movie:1518204",
     "tmdb:movie:1534256",
     "tmdb:movie:1548762",
     "tmdb:movie:1559984",

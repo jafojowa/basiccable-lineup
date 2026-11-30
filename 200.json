@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 200,
-  "version": "2026-11-23T14:39:26Z",
+  "version": "2026-11-30T15:28:22Z",
   "source": "tmdb-keywords:new year's eve,new year",
   "providerKeys": [
     "tmdb:movie:5",
@@ -308,6 +308,7 @@
     "tmdb:movie:1786666",
     "tmdb:movie:1803161",
     "tmdb:movie:1808238",
-    "tmdb:movie:1830825"
+    "tmdb:movie:1830825",
+    "tmdb:movie:1843464"
   ]
 }

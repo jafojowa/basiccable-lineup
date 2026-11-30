@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 145,
-  "version": "2026-11-23T14:39:26Z",
+  "version": "2026-11-30T15:28:22Z",
   "source": "tmdb-keywords:fashion,makeover,model",
   "providerKeys": [
     "tmdb:tv:331",
@@ -246,6 +246,7 @@
     "tmdb:tv:299282",
     "tmdb:tv:301546",
     "tmdb:tv:305319",
+    "tmdb:tv:307013",
     "tmdb:tv:309632",
     "tmdb:tv:312423",
     "tmdb:tv:315880",

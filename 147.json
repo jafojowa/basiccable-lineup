@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 147,
-  "version": "2026-11-09T12:52:39Z",
+  "version": "2026-11-30T15:28:22Z",
   "source": "tmdb-keywords:superhero,supervillain",
   "providerKeys": [
     "tmdb:tv:131",
@@ -42,6 +42,7 @@
     "tmdb:tv:1469",
     "tmdb:tv:1482",
     "tmdb:tv:1487",
+    "tmdb:tv:1550",
     "tmdb:tv:1618",
     "tmdb:tv:1651",
     "tmdb:tv:1664",
@@ -279,6 +280,7 @@
     "tmdb:tv:46128",
     "tmdb:tv:46345",
     "tmdb:tv:47907",
+    "tmdb:tv:48860",
     "tmdb:tv:50275",
     "tmdb:tv:51523",
     "tmdb:tv:52264",
@@ -462,6 +464,7 @@
     "tmdb:tv:111312",
     "tmdb:tv:112193",
     "tmdb:tv:112851",
+    "tmdb:tv:114251",
     "tmdb:tv:114466",
     "tmdb:tv:114472",
     "tmdb:tv:115003",
@@ -674,6 +677,8 @@
     "tmdb:tv:336195",
     "tmdb:tv:338740",
     "tmdb:tv:338873",
-    "tmdb:tv:339975"
+    "tmdb:tv:339975",
+    "tmdb:tv:343645",
+    "tmdb:tv:343894"
   ]
 }
