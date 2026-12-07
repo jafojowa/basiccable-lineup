@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 57,
-  "version": "2026-11-30T15:28:22Z",
+  "version": "2026-12-07T15:22:09Z",
   "source": "tmdb-keywords:nature,wildlife;genres:Documentary;kinds:movie,tv",
   "providerKeys": [
     "tmdb:movie:501",
@@ -1382,8 +1382,12 @@
     "tmdb:movie:1828294",
     "tmdb:movie:1831188",
     "tmdb:movie:1836748",
+    "tmdb:movie:1841488",
     "tmdb:movie:1841544",
     "tmdb:movie:1855347",
+    "tmdb:movie:1857180",
+    "tmdb:movie:1858210",
+    "tmdb:movie:1863028",
     "tmdb:tv:1044",
     "tmdb:tv:1236",
     "tmdb:tv:1904",

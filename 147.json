@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 147,
-  "version": "2026-11-30T15:28:22Z",
+  "version": "2026-12-07T15:22:09Z",
   "source": "tmdb-keywords:superhero,supervillain",
   "providerKeys": [
     "tmdb:tv:131",
@@ -672,8 +672,10 @@
     "tmdb:tv:325539",
     "tmdb:tv:326536",
     "tmdb:tv:327089",
+    "tmdb:tv:328941",
     "tmdb:tv:330668",
     "tmdb:tv:331916",
+    "tmdb:tv:332434",
     "tmdb:tv:336195",
     "tmdb:tv:338740",
     "tmdb:tv:338873",

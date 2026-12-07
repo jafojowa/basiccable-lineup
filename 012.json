@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 12,
-  "version": "2026-11-23T14:39:26Z",
+  "version": "2026-12-07T15:22:09Z",
   "source": "tmdb-keywords:con artist,swindle,scam",
   "providerKeys": [
     "tmdb:movie:161",
@@ -255,6 +255,7 @@
     "tmdb:movie:673627",
     "tmdb:movie:695409",
     "tmdb:movie:722949",
+    "tmdb:movie:729684",
     "tmdb:movie:748357",
     "tmdb:movie:770643",
     "tmdb:movie:788922",

@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 23,
-  "version": "2026-11-30T15:28:22Z",
+  "version": "2026-12-07T15:22:09Z",
   "source": "tmdb-keywords:haunted house,ghost,haunting",
   "providerKeys": [
     "tmdb:movie:219",
@@ -1780,6 +1780,7 @@
     "tmdb:movie:950030",
     "tmdb:movie:950088",
     "tmdb:movie:953754",
+    "tmdb:movie:954513",
     "tmdb:movie:956301",
     "tmdb:movie:960525",
     "tmdb:movie:965426",
@@ -2546,6 +2547,7 @@
     "tmdb:movie:1765977",
     "tmdb:movie:1767808",
     "tmdb:movie:1769929",
+    "tmdb:movie:1770196",
     "tmdb:movie:1770595",
     "tmdb:movie:1771162",
     "tmdb:movie:1773143",
@@ -2573,6 +2575,7 @@
     "tmdb:movie:1806132",
     "tmdb:movie:1807122",
     "tmdb:movie:1807757",
+    "tmdb:movie:1809944",
     "tmdb:movie:1810250",
     "tmdb:movie:1810968",
     "tmdb:movie:1812445",
@@ -2583,6 +2586,10 @@
     "tmdb:movie:1826075",
     "tmdb:movie:1827066",
     "tmdb:movie:1828281",
-    "tmdb:movie:1849715"
+    "tmdb:movie:1841274",
+    "tmdb:movie:1849715",
+    "tmdb:movie:1858508",
+    "tmdb:movie:1860942",
+    "tmdb:movie:1861899"
   ]
 }

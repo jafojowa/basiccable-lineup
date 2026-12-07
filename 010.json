@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 10,
-  "version": "2026-11-30T15:28:22Z",
+  "version": "2026-12-07T15:22:09Z",
   "source": "tmdb-keywords:conspiracy,paranoia,cover-up",
   "providerKeys": [
     "tmdb:movie:63",
@@ -980,6 +980,7 @@
     "tmdb:movie:1646652",
     "tmdb:movie:1647985",
     "tmdb:movie:1653046",
+    "tmdb:movie:1653140",
     "tmdb:movie:1659799",
     "tmdb:movie:1659983",
     "tmdb:movie:1661050",
@@ -1060,6 +1061,7 @@
     "tmdb:movie:1804500",
     "tmdb:movie:1806830",
     "tmdb:movie:1807660",
+    "tmdb:movie:1809944",
     "tmdb:movie:1810031",
     "tmdb:movie:1811891",
     "tmdb:movie:1814071",
@@ -1075,6 +1077,7 @@
     "tmdb:movie:1838726",
     "tmdb:movie:1843327",
     "tmdb:movie:1852552",
-    "tmdb:movie:1853122"
+    "tmdb:movie:1853122",
+    "tmdb:movie:1859421"
   ]
 }
