@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 29,
-  "version": "2026-12-07T15:22:09Z",
+  "version": "2026-12-14T20:53:43Z",
   "source": "tmdb-keywords:time travel,time loop",
   "providerKeys": [
     "tmdb:movie:63",
@@ -1124,6 +1124,7 @@
     "tmdb:movie:1399525",
     "tmdb:movie:1401535",
     "tmdb:movie:1401586",
+    "tmdb:movie:1403544",
     "tmdb:movie:1404386",
     "tmdb:movie:1404861",
     "tmdb:movie:1405561",
@@ -1406,6 +1407,9 @@
     "tmdb:movie:1842128",
     "tmdb:movie:1847544",
     "tmdb:movie:1854078",
-    "tmdb:movie:1859908"
+    "tmdb:movie:1859908",
+    "tmdb:movie:1870503",
+    "tmdb:movie:1870601",
+    "tmdb:movie:1876924"
   ]
 }

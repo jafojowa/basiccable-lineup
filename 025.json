@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 25,
-  "version": "2026-12-07T15:22:09Z",
+  "version": "2026-12-14T20:53:43Z",
   "source": "tmdb-keywords:cult film,b movie,exploitation",
   "providerKeys": [
     "tmdb:movie:540",
@@ -1111,6 +1111,7 @@
     "tmdb:movie:1827920",
     "tmdb:movie:1828930",
     "tmdb:movie:1857053",
-    "tmdb:movie:1862690"
+    "tmdb:movie:1862690",
+    "tmdb:movie:1878051"
   ]
 }

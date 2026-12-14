@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 21,
-  "version": "2026-12-07T15:22:09Z",
+  "version": "2026-12-14T20:53:43Z",
   "source": "tmdb-keywords:zombie,undead,zombie apocalypse",
   "providerKeys": [
     "tmdb:movie:138",
@@ -1719,6 +1719,7 @@
     "tmdb:movie:1801846",
     "tmdb:movie:1802066",
     "tmdb:movie:1802315",
+    "tmdb:movie:1802324",
     "tmdb:movie:1805036",
     "tmdb:movie:1807444",
     "tmdb:movie:1810709",
@@ -1738,6 +1739,10 @@
     "tmdb:movie:1853643",
     "tmdb:movie:1856461",
     "tmdb:movie:1856532",
-    "tmdb:movie:1860894"
+    "tmdb:movie:1860894",
+    "tmdb:movie:1866750",
+    "tmdb:movie:1866936",
+    "tmdb:movie:1874992",
+    "tmdb:movie:1879721"
   ]
 }

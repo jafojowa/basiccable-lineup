@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 34,
-  "version": "2026-12-07T15:22:09Z",
+  "version": "2026-12-14T20:53:43Z",
   "source": "tmdb-keywords:superhero,supervillain",
   "providerKeys": [
     "tmdb:movie:155",
@@ -831,6 +831,7 @@
     "tmdb:movie:689751",
     "tmdb:movie:691482",
     "tmdb:movie:693675",
+    "tmdb:movie:696451",
     "tmdb:movie:698543",
     "tmdb:movie:702357",
     "tmdb:movie:702939",
@@ -1163,6 +1164,7 @@
     "tmdb:movie:1379695",
     "tmdb:movie:1386986",
     "tmdb:movie:1387029",
+    "tmdb:movie:1389765",
     "tmdb:movie:1392875",
     "tmdb:movie:1401184",
     "tmdb:movie:1404376",
@@ -1282,7 +1284,6 @@
     "tmdb:movie:1822302",
     "tmdb:movie:1824219",
     "tmdb:movie:1843103",
-    "tmdb:movie:1852190",
     "tmdb:movie:1856178",
     "tmdb:movie:1862293"
   ]

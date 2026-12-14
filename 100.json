@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 100,
-  "version": "2026-11-30T15:28:22Z",
+  "version": "2026-12-14T20:53:43Z",
   "source": "tmdb-keywords:mafia,organized crime,drug cartel",
   "providerKeys": [
     "tmdb:tv:383",
@@ -92,6 +92,7 @@
     "tmdb:tv:52448",
     "tmdb:tv:52810",
     "tmdb:tv:53352",
+    "tmdb:tv:53391",
     "tmdb:tv:53651",
     "tmdb:tv:54650",
     "tmdb:tv:57033",
@@ -317,6 +318,7 @@
     "tmdb:tv:313311",
     "tmdb:tv:313346",
     "tmdb:tv:319189",
+    "tmdb:tv:319661",
     "tmdb:tv:321002",
     "tmdb:tv:325129",
     "tmdb:tv:325216",

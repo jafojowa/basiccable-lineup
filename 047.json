@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 47,
-  "version": "2026-12-07T15:22:09Z",
+  "version": "2026-12-14T20:53:43Z",
   "source": "tmdb-keywords:parody,spoof,satire",
   "providerKeys": [
     "tmdb:movie:68",
@@ -1948,6 +1948,7 @@
     "tmdb:movie:1393899",
     "tmdb:movie:1396801",
     "tmdb:movie:1400039",
+    "tmdb:movie:1400224",
     "tmdb:movie:1401220",
     "tmdb:movie:1401240",
     "tmdb:movie:1401527",
@@ -2140,6 +2141,7 @@
     "tmdb:movie:1594859",
     "tmdb:movie:1595047",
     "tmdb:movie:1596098",
+    "tmdb:movie:1596174",
     "tmdb:movie:1596410",
     "tmdb:movie:1597598",
     "tmdb:movie:1597787",
@@ -2153,6 +2155,7 @@
     "tmdb:movie:1606055",
     "tmdb:movie:1608456",
     "tmdb:movie:1608664",
+    "tmdb:movie:1610901",
     "tmdb:movie:1612472",
     "tmdb:movie:1614609",
     "tmdb:movie:1614688",
@@ -2266,7 +2269,6 @@
     "tmdb:movie:1714191",
     "tmdb:movie:1714470",
     "tmdb:movie:1714553",
-    "tmdb:movie:1715306",
     "tmdb:movie:1715351",
     "tmdb:movie:1715670",
     "tmdb:movie:1717569",
@@ -2425,6 +2427,10 @@
     "tmdb:movie:1857053",
     "tmdb:movie:1858368",
     "tmdb:movie:1858372",
-    "tmdb:movie:1858580"
+    "tmdb:movie:1858580",
+    "tmdb:movie:1864481",
+    "tmdb:movie:1866342",
+    "tmdb:movie:1870571",
+    "tmdb:movie:1879827"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 41,
-  "version": "2026-12-07T15:22:09Z",
+  "version": "2026-12-14T20:53:43Z",
   "source": "tmdb-keywords:boxing,mixed martial arts",
   "providerKeys": [
     "tmdb:movie:6",
@@ -670,6 +670,8 @@
     "tmdb:movie:1824016",
     "tmdb:movie:1824743",
     "tmdb:movie:1825215",
-    "tmdb:movie:1843132"
+    "tmdb:movie:1843132",
+    "tmdb:movie:1872912",
+    "tmdb:movie:1875766"
   ]
 }

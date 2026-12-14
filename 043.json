@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 43,
-  "version": "2026-12-07T15:22:09Z",
+  "version": "2026-12-14T20:53:43Z",
   "source": "tmdb-keywords:baseball",
   "providerKeys": [
     "tmdb:movie:287",
@@ -33,6 +33,7 @@
     "tmdb:movie:20536",
     "tmdb:movie:21138",
     "tmdb:movie:21518",
+    "tmdb:movie:21845",
     "tmdb:movie:22597",
     "tmdb:movie:23479",
     "tmdb:movie:24663",
@@ -465,6 +466,7 @@
     "tmdb:movie:1173444",
     "tmdb:movie:1174873",
     "tmdb:movie:1178799",
+    "tmdb:movie:1178808",
     "tmdb:movie:1183898",
     "tmdb:movie:1188698",
     "tmdb:movie:1190991",
@@ -570,6 +572,7 @@
     "tmdb:movie:1801931",
     "tmdb:movie:1809855",
     "tmdb:movie:1819305",
-    "tmdb:movie:1820856"
+    "tmdb:movie:1820856",
+    "tmdb:movie:1879927"
   ]
 }

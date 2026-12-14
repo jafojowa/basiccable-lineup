@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 5,
-  "version": "2026-12-07T15:22:09Z",
+  "version": "2026-12-14T20:53:43Z",
   "source": "tmdb-keywords:gangster,mafia,organized crime",
   "providerKeys": [
     "tmdb:movie:73",
@@ -994,7 +994,6 @@
     "tmdb:movie:244492",
     "tmdb:movie:245556",
     "tmdb:movie:245580",
-    "tmdb:movie:245891",
     "tmdb:movie:246087",
     "tmdb:movie:246384",
     "tmdb:movie:246455",
@@ -1978,6 +1977,8 @@
     "tmdb:movie:1857053",
     "tmdb:movie:1860510",
     "tmdb:movie:1860731",
-    "tmdb:movie:1862159"
+    "tmdb:movie:1862159",
+    "tmdb:movie:1862202",
+    "tmdb:movie:1866484"
   ]
 }
