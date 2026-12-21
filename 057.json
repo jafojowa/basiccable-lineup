@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 57,
-  "version": "2026-12-14T20:53:43Z",
+  "version": "2026-12-21T11:49:32Z",
   "source": "tmdb-keywords:nature,wildlife;genres:Documentary;kinds:movie,tv",
   "providerKeys": [
     "tmdb:movie:501",
@@ -1280,6 +1280,7 @@
     "tmdb:movie:1645972",
     "tmdb:movie:1646980",
     "tmdb:movie:1648662",
+    "tmdb:movie:1648927",
     "tmdb:movie:1650918",
     "tmdb:movie:1653068",
     "tmdb:movie:1653263",
@@ -1309,6 +1310,7 @@
     "tmdb:movie:1702458",
     "tmdb:movie:1704257",
     "tmdb:movie:1704571",
+    "tmdb:movie:1705508",
     "tmdb:movie:1705936",
     "tmdb:movie:1708026",
     "tmdb:movie:1711052",
@@ -1321,6 +1323,7 @@
     "tmdb:movie:1724699",
     "tmdb:movie:1724893",
     "tmdb:movie:1725723",
+    "tmdb:movie:1725921",
     "tmdb:movie:1727767",
     "tmdb:movie:1729727",
     "tmdb:movie:1730275",
@@ -1383,6 +1386,8 @@
     "tmdb:movie:1836748",
     "tmdb:movie:1841488",
     "tmdb:movie:1841544",
+    "tmdb:movie:1842413",
+    "tmdb:movie:1842467",
     "tmdb:movie:1855347",
     "tmdb:movie:1857180",
     "tmdb:movie:1858210",
@@ -1390,6 +1395,9 @@
     "tmdb:movie:1874653",
     "tmdb:movie:1875883",
     "tmdb:movie:1875988",
+    "tmdb:movie:1882775",
+    "tmdb:movie:1883151",
+    "tmdb:movie:1886370",
     "tmdb:tv:1044",
     "tmdb:tv:1236",
     "tmdb:tv:1904",
@@ -1856,6 +1864,7 @@
     "tmdb:tv:317893",
     "tmdb:tv:318259",
     "tmdb:tv:319905",
+    "tmdb:tv:320120",
     "tmdb:tv:323672",
     "tmdb:tv:325451",
     "tmdb:tv:326554",
@@ -1879,6 +1888,7 @@
     "tmdb:tv:342119",
     "tmdb:tv:343257",
     "tmdb:tv:345118",
-    "tmdb:tv:345248"
+    "tmdb:tv:345248",
+    "tmdb:tv:346313"
   ]
 }

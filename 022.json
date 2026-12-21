@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 22,
-  "version": "2026-12-14T20:53:43Z",
+  "version": "2026-12-21T11:49:32Z",
   "source": "tmdb-keywords:vampire,werewolf",
   "providerKeys": [
     "tmdb:movie:138",
@@ -1900,6 +1900,7 @@
     "tmdb:movie:1792737",
     "tmdb:movie:1798581",
     "tmdb:movie:1800332",
+    "tmdb:movie:1801267",
     "tmdb:movie:1802158",
     "tmdb:movie:1802789",
     "tmdb:movie:1803699",
@@ -1926,7 +1927,6 @@
     "tmdb:movie:1853619",
     "tmdb:movie:1861073",
     "tmdb:movie:1862310",
-    "tmdb:movie:1862343",
     "tmdb:movie:1870153",
     "tmdb:movie:1870648",
     "tmdb:movie:1872361",
@@ -1935,6 +1935,7 @@
     "tmdb:movie:1876939",
     "tmdb:movie:1877145",
     "tmdb:movie:1878466",
-    "tmdb:movie:1879714"
+    "tmdb:movie:1879714",
+    "tmdb:movie:1887711"
   ]
 }
