@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 6,
-  "version": "2026-12-21T11:49:32Z",
+  "version": "2026-12-28T13:07:39Z",
   "source": "tmdb-keywords:heist,bank robbery,robbery",
   "providerKeys": [
     "tmdb:movie:16",
@@ -1175,6 +1175,7 @@
     "tmdb:movie:667388",
     "tmdb:movie:668253",
     "tmdb:movie:674945",
+    "tmdb:movie:676923",
     "tmdb:movie:682205",
     "tmdb:movie:682773",
     "tmdb:movie:684513",
@@ -1521,6 +1522,7 @@
     "tmdb:movie:1588914",
     "tmdb:movie:1590573",
     "tmdb:movie:1594633",
+    "tmdb:movie:1597473",
     "tmdb:movie:1600128",
     "tmdb:movie:1600990",
     "tmdb:movie:1601450",
@@ -1586,6 +1588,7 @@
     "tmdb:movie:1859951",
     "tmdb:movie:1863629",
     "tmdb:movie:1882892",
-    "tmdb:movie:1887323"
+    "tmdb:movie:1887323",
+    "tmdb:movie:1890603"
   ]
 }

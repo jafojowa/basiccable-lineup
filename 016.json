@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 16,
-  "version": "2026-12-21T11:49:32Z",
+  "version": "2026-12-28T13:07:39Z",
   "source": "tmdb-keywords:martial arts,kung fu,karate",
   "providerKeys": [
     "tmdb:movie:24",
@@ -644,6 +644,7 @@
     "tmdb:movie:64161",
     "tmdb:movie:64205",
     "tmdb:movie:64259",
+    "tmdb:movie:64261",
     "tmdb:movie:64272",
     "tmdb:movie:64273",
     "tmdb:movie:64305",
@@ -2248,6 +2249,7 @@
     "tmdb:movie:1269317",
     "tmdb:movie:1269732",
     "tmdb:movie:1269941",
+    "tmdb:movie:1272405",
     "tmdb:movie:1280738",
     "tmdb:movie:1280790",
     "tmdb:movie:1280822",
@@ -2381,6 +2383,7 @@
     "tmdb:movie:1756902",
     "tmdb:movie:1765959",
     "tmdb:movie:1782213",
+    "tmdb:movie:1783632",
     "tmdb:movie:1816166",
     "tmdb:movie:1816805",
     "tmdb:movie:1820242",

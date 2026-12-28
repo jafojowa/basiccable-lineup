@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 8,
-  "version": "2026-12-21T11:49:32Z",
+  "version": "2026-12-28T13:07:39Z",
   "source": "tmdb-keywords:courtroom,trial",
   "providerKeys": [
     "tmdb:movie:93",
@@ -521,6 +521,7 @@
     "tmdb:movie:1483565",
     "tmdb:movie:1483874",
     "tmdb:movie:1484913",
+    "tmdb:movie:1525415",
     "tmdb:movie:1545317",
     "tmdb:movie:1571942",
     "tmdb:movie:1575768",
@@ -543,7 +544,6 @@
     "tmdb:movie:1806302",
     "tmdb:movie:1823907",
     "tmdb:movie:1831555",
-    "tmdb:movie:1847688",
     "tmdb:movie:1884065"
   ]
 }

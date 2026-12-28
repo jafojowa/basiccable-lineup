@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 112,
-  "version": "2026-12-07T15:22:09Z",
+  "version": "2026-12-28T13:07:39Z",
   "source": "tmdb-keywords:home improvement,renovation",
   "providerKeys": [
     "tmdb:tv:389",
@@ -122,6 +122,7 @@
     "tmdb:tv:331461",
     "tmdb:tv:337983",
     "tmdb:tv:340187",
-    "tmdb:tv:343806"
+    "tmdb:tv:343806",
+    "tmdb:tv:346988"
   ]
 }

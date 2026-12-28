@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 31,
-  "version": "2026-12-21T11:49:32Z",
+  "version": "2026-12-28T13:07:39Z",
   "source": "tmdb-keywords:robot,artificial intelligence,android,cyborg",
   "providerKeys": [
     "tmdb:movie:11",
@@ -874,7 +874,6 @@
     "tmdb:movie:1637334",
     "tmdb:movie:1637745",
     "tmdb:movie:1641622",
-    "tmdb:movie:1650025",
     "tmdb:movie:1668633",
     "tmdb:movie:1672002",
     "tmdb:movie:1672375",
@@ -887,6 +886,7 @@
     "tmdb:movie:1708626",
     "tmdb:movie:1710418",
     "tmdb:movie:1717128",
+    "tmdb:movie:1718699",
     "tmdb:movie:1730489",
     "tmdb:movie:1733643",
     "tmdb:movie:1742926",
@@ -908,6 +908,8 @@
     "tmdb:movie:1858505",
     "tmdb:movie:1858541",
     "tmdb:movie:1877273",
-    "tmdb:movie:1886679"
+    "tmdb:movie:1883153",
+    "tmdb:movie:1886679",
+    "tmdb:movie:1890903"
   ]
 }

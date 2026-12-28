@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 94,
-  "version": "2026-12-21T11:49:32Z",
+  "version": "2026-12-28T13:07:39Z",
   "source": "tmdb-keywords:teenager,high school",
   "providerKeys": [
     "tmdb:tv:6",
@@ -56,6 +56,7 @@
     "tmdb:tv:2431",
     "tmdb:tv:2589",
     "tmdb:tv:2715",
+    "tmdb:tv:2725",
     "tmdb:tv:2733",
     "tmdb:tv:2802",
     "tmdb:tv:2808",
@@ -1030,7 +1031,6 @@
     "tmdb:tv:278870",
     "tmdb:tv:279044",
     "tmdb:tv:279302",
-    "tmdb:tv:280160",
     "tmdb:tv:280438",
     "tmdb:tv:282282",
     "tmdb:tv:282874",
@@ -1128,7 +1128,6 @@
     "tmdb:tv:337535",
     "tmdb:tv:338251",
     "tmdb:tv:339051",
-    "tmdb:tv:339392",
     "tmdb:tv:340310",
     "tmdb:tv:340397",
     "tmdb:tv:340505",

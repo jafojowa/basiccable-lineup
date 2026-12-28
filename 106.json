@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 106,
-  "version": "2026-12-21T11:49:32Z",
+  "version": "2026-12-28T13:07:39Z",
   "source": "tmdb-keywords:supernatural,paranormal",
   "providerKeys": [
     "tmdb:tv:32",
@@ -197,6 +197,7 @@
     "tmdb:tv:38671",
     "tmdb:tv:38806",
     "tmdb:tv:38811",
+    "tmdb:tv:39083",
     "tmdb:tv:39351",
     "tmdb:tv:39434",
     "tmdb:tv:39435",
@@ -584,6 +585,7 @@
     "tmdb:tv:92090",
     "tmdb:tv:92916",
     "tmdb:tv:93011",
+    "tmdb:tv:93055",
     "tmdb:tv:93241",
     "tmdb:tv:93593",
     "tmdb:tv:93653",
@@ -600,6 +602,7 @@
     "tmdb:tv:94930",
     "tmdb:tv:95049",
     "tmdb:tv:95135",
+    "tmdb:tv:95147",
     "tmdb:tv:95186",
     "tmdb:tv:95203",
     "tmdb:tv:95210",
@@ -1071,6 +1074,7 @@
     "tmdb:tv:303143",
     "tmdb:tv:303150",
     "tmdb:tv:303434",
+    "tmdb:tv:303655",
     "tmdb:tv:304210",
     "tmdb:tv:304412",
     "tmdb:tv:305107",
@@ -1104,6 +1108,7 @@
     "tmdb:tv:317299",
     "tmdb:tv:318478",
     "tmdb:tv:319101",
+    "tmdb:tv:319946",
     "tmdb:tv:320598",
     "tmdb:tv:320714",
     "tmdb:tv:322054",
@@ -1137,6 +1142,8 @@
     "tmdb:tv:342772",
     "tmdb:tv:343620",
     "tmdb:tv:345576",
-    "tmdb:tv:345614"
+    "tmdb:tv:345614",
+    "tmdb:tv:346934",
+    "tmdb:tv:347265"
   ]
 }

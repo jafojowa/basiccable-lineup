@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "catalogNumber": 109,
-  "version": "2026-12-07T15:22:09Z",
+  "version": "2026-12-28T13:07:39Z",
   "source": "tmdb-keywords:science,scientist",
   "providerKeys": [
     "tmdb:tv:607",
@@ -215,6 +215,7 @@
     "tmdb:tv:336513",
     "tmdb:tv:338640",
     "tmdb:tv:343671",
-    "tmdb:tv:344580"
+    "tmdb:tv:344580",
+    "tmdb:tv:347110"
   ]
 }
